@@ -3,6 +3,24 @@
 
 window.PRODUTOS_INICIAIS = [
   {
+    "id": 1795815379666,
+    "codigo": "19",
+    "titulo": "Cordão de Luzes Natalinas 100 LED Branco Quente 9.5m para Árvore e Interior",
+    "categoria": "casa",
+    "categoriaNome": "Casa & Cozinha",
+    "plataforma": "mercadolivre",
+    "plataformaNome": "Mercado Livre",
+    "precoAntigo": 27.24,
+    "precoAtual": 21.28,
+    "parcelamento": "Oferta selecionada na Vitrine Express",
+    "avaliacao": "4.9",
+    "vendidos": "Destaque da Vitrine",
+    "destaqueVideo": true,
+    "freteGratis": false,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_736771-MLA117599831710_102026-P.webp",
+    "linkAfiliado": "https://meli.la/2iDLCgJ"
+  },
+  {
     "id": 1794564546106,
     "codigo": "18",
     "titulo": "Ar condicionado Split Hi Wall Gree G-Side Auto Inverter 12.000 Btus Frio 220V R-32 - R$ 2.339",
