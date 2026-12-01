@@ -3,6 +3,24 @@
 
 window.PRODUTOS_INICIAIS = [
   {
+    "id": 1796122603845,
+    "codigo": "20",
+    "titulo": "Massageador Pescoço Mãozinha 3D Ombro Recarregável Elétrico Com Aquecimento Massagem Relaxante Liberação Alivio Muscular Cervical Lombar Costas Tensão Dores Portátil Sem Fio USB-C Ajustável Nixzen",
+    "categoria": "beleza",
+    "categoriaNome": "Beleza & Cuidados",
+    "plataforma": "mercadolivre",
+    "plataformaNome": "Mercado Livre",
+    "precoAntigo": 93.31,
+    "precoAtual": 72.9,
+    "parcelamento": "Oferta selecionada na Vitrine Express",
+    "avaliacao": "4.9",
+    "vendidos": "Destaque da Vitrine",
+    "destaqueVideo": true,
+    "freteGratis": false,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_991354-MLA114640202595_072026-P.webp",
+    "linkAfiliado": "https://meli.la/1ULqyr3"
+  },
+  {
     "id": 1795815379666,
     "codigo": "19",
     "titulo": "Cordão de Luzes Natalinas 100 LED Branco Quente 9.5m para Árvore e Interior",
