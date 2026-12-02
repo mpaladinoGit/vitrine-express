@@ -3,6 +3,24 @@
 
 window.PRODUTOS_INICIAIS = [
   {
+    "id": 1796208140628,
+    "codigo": "20",
+    "titulo": "Massageador Pescoço Ombros Sem Fio Com Aquecimento 127/220v Verde",
+    "categoria": "beleza",
+    "categoriaNome": "Beleza & Cuidados",
+    "plataforma": "mercadolivre",
+    "plataformaNome": "Mercado Livre",
+    "precoAntigo": 88.19,
+    "precoAtual": 68.9,
+    "parcelamento": "Oferta selecionada na Vitrine Express",
+    "avaliacao": "4.9",
+    "vendidos": "Destaque da Vitrine",
+    "destaqueVideo": true,
+    "freteGratis": false,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_932905-MLB113063054100_072026-P.webp",
+    "linkAfiliado": "https://meli.la/2jGymEU"
+  },
+  {
     "id": 1795815379666,
     "codigo": "19",
     "titulo": "Cordão de Luzes Natalinas 100 LED Branco Quente 9.5m para Árvore e Interior",
