@@ -18,7 +18,8 @@ window.PRODUTOS_INICIAIS = [
     "destaqueVideo": true,
     "freteGratis": false,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_932905-MLB113063054100_072026-P.webp",
-    "linkAfiliado": "https://meli.la/2jGymEU"
+    "linkAfiliado": "https://meli.la/2jGymEU",
+    "video": "videos_gerados/vitrine_express_cod_20_1796208158.mp4"
   },
   {
     "id": 1795815379666,
