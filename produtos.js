@@ -3,6 +3,24 @@
 
 window.PRODUTOS_INICIAIS = [
   {
+    "id": 1796310678090,
+    "codigo": "21",
+    "titulo": "Extensão Filtro Linha Turbo Pd Régua 20 5 Tomada Usb Indução Branco 110250v",
+    "categoria": "casa",
+    "categoriaNome": "Casa & Cozinha",
+    "plataforma": "mercadolivre",
+    "plataformaNome": "Mercado Livre",
+    "precoAntigo": 92.48,
+    "precoAtual": 72.25,
+    "parcelamento": "Oferta selecionada na Vitrine Express",
+    "avaliacao": "4.9",
+    "vendidos": "Destaque da Vitrine",
+    "destaqueVideo": true,
+    "freteGratis": false,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_876016-MLB115257401832_082026-P.webp",
+    "linkAfiliado": "https://meli.la/1bctHMC"
+  },
+  {
     "id": 1796208140628,
     "codigo": "20",
     "titulo": "Massageador Pescoço Ombros Sem Fio Com Aquecimento 127/220v Verde",
